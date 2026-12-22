@@ -1,0 +1,23 @@
+MINHA FLORICULTURA — pacote inicial para Android
+
+O que contém:
+- Aplicação web responsiva e instalável como PWA quando hospedada em HTTPS.
+- Acesso demonstrativo por senha: Rafael2026.
+- Cadastro, edição, exclusão e pesquisa de plantas.
+- Vendas com cliente, quantidade, preço e forma de pagamento.
+- Atualização de estoque ao vender, gestão de lucro e resumo por pagamento.
+- Calculadora.
+- Dados guardados no armazenamento local do navegador deste aparelho.
+
+Como abrir:
+1. Extraia os arquivos.
+2. Hospede a pasta em um serviço HTTPS (por exemplo, hospedagem estática).
+3. No Android, abra o endereço no Chrome.
+4. Use o menu do Chrome > Instalar app ou Adicionar à tela inicial.
+
+IMPORTANTE:
+- Este pacote NÃO é um APK e ainda não está publicado numa loja.
+- O PIN é demonstrativo, não é autenticação segura de produção.
+- Os dados ficam somente no navegador/aparelho; limpar os dados do navegador pode apagá-los.
+- Configure backend, autenticação segura e backup antes de usar com dados comerciais reais.
+- Foram incluídos os 95 nomes de frutíferas recebidos e 63 nomes ornamentais que aparecem no texto. A lista fornecida informa 113 ornamentais, mas faltam no texto os nomes entre I e Q; adicione os restantes pela tela Estoque.
